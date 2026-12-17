@@ -4,7 +4,7 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <title>Mon projet</title>
+  <title>Mon projet hello word </title>
 </head>
 <body>
   <header>
